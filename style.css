@@ -23,7 +23,7 @@ body{
     display: flex;
     flex-direction: column;
     background: transparent;
-    box-shadow: 0 0 10px #fff;
+    box-shadow: 0 0 20px #fff;
     padding: 20px 40px;
     border-radius: 20px;
     width: 350px;
@@ -63,7 +63,7 @@ body{
     max-width: fit-content;
     color: white;
     background: transparent;
-    box-shadow: 0 0 10px #fff;
+    box-shadow: 0 0 5px #fff;
     padding: 5px 15px;
     border-radius: 15px;
     border: none;
@@ -72,8 +72,9 @@ body{
     font-weight: bold;
     font-size: 16px;
     cursor: pointer;
+    transition: box-shadow .3s ease;
 }
-.login-form button:focus{
+.login-form button:hover{
     box-shadow: 0 0 20px #fff;
 }
 
